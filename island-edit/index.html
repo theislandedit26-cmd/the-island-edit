@@ -1,0 +1,130 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>The Island Edit — cute finds for island girls</title>
+  <meta name="description" content="Phone mirrors, content-creator gadgets, makeup brushes, jewelry finds, and plushies — curated for Malta's girls." />
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link href="https://fonts.googleapis.com/css2?family=Bagel+Fat+One&family=Quicksand:wght@500;600;700&family=Inter:wght@400;500;600&family=IBM+Plex+Mono:wght@400;500&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+
+  <header class="site-header">
+    <a class="brand" href="/" aria-label="The Island Edit — home">
+      <svg class="sun-mark" viewBox="0 0 100 100" width="40" height="40" aria-hidden="true">
+        <g fill="#F3D17E">
+          <polygon points="50,2 42,20 58,20" />
+          <polygon points="50,2 42,20 58,20" transform="rotate(45 50 50)" />
+          <polygon points="50,2 42,20 58,20" transform="rotate(90 50 50)" />
+          <polygon points="50,2 42,20 58,20" transform="rotate(135 50 50)" />
+          <polygon points="50,2 42,20 58,20" transform="rotate(180 50 50)" />
+          <polygon points="50,2 42,20 58,20" transform="rotate(225 50 50)" />
+          <polygon points="50,2 42,20 58,20" transform="rotate(270 50 50)" />
+          <polygon points="50,2 42,20 58,20" transform="rotate(315 50 50)" />
+        </g>
+        <circle cx="50" cy="50" r="32" fill="#F3D17E" stroke="#C17C54" stroke-width="2" />
+        <text x="50" y="60" text-anchor="middle" font-family="'Bagel Fat One', sans-serif" font-size="30" fill="#3B2A24">tie</text>
+      </svg>
+      <span class="wordmark">the island edit</span>
+    </a>
+
+    <nav class="header-nav">
+      <button id="cart-toggle" class="cart-toggle" aria-haspopup="true" aria-expanded="false">
+        Bag <span id="cart-count" class="cart-count">0</span>
+      </button>
+    </nav>
+  </header>
+
+  <section class="hero">
+    <div class="hero-scene" aria-hidden="true">
+      <svg class="hero-sun" viewBox="0 0 100 100">
+        <g fill="#F3D17E" opacity="0.9">
+          <polygon points="50,2 42,20 58,20" />
+          <polygon points="50,2 42,20 58,20" transform="rotate(45 50 50)" />
+          <polygon points="50,2 42,20 58,20" transform="rotate(90 50 50)" />
+          <polygon points="50,2 42,20 58,20" transform="rotate(135 50 50)" />
+          <polygon points="50,2 42,20 58,20" transform="rotate(180 50 50)" />
+          <polygon points="50,2 42,20 58,20" transform="rotate(225 50 50)" />
+          <polygon points="50,2 42,20 58,20" transform="rotate(270 50 50)" />
+          <polygon points="50,2 42,20 58,20" transform="rotate(315 50 50)" />
+        </g>
+        <circle cx="50" cy="50" r="30" fill="#F3D17E" />
+      </svg>
+      <svg class="palm palm-left" viewBox="0 0 200 260">
+        <path d="M100,260 L100,90" stroke="#3B2A24" stroke-width="10" fill="none" stroke-linecap="round"/>
+        <path d="M100,95 C40,80 20,40 10,10 C55,20 90,55 100,95 Z" fill="#3B2A24"/>
+        <path d="M100,95 C160,80 180,40 190,10 C145,20 110,55 100,95 Z" fill="#3B2A24"/>
+        <path d="M100,90 C70,60 55,30 55,0 C90,25 100,60 100,90 Z" fill="#3B2A24"/>
+        <path d="M100,90 C130,60 145,30 145,0 C110,25 100,60 100,90 Z" fill="#3B2A24"/>
+      </svg>
+      <svg class="palm palm-right" viewBox="0 0 200 260">
+        <path d="M100,260 L100,90" stroke="#3B2A24" stroke-width="10" fill="none" stroke-linecap="round"/>
+        <path d="M100,95 C40,80 20,40 10,10 C55,20 90,55 100,95 Z" fill="#3B2A24"/>
+        <path d="M100,95 C160,80 180,40 190,10 C145,20 110,55 100,95 Z" fill="#3B2A24"/>
+        <path d="M100,90 C70,60 55,30 55,0 C90,25 100,60 100,90 Z" fill="#3B2A24"/>
+        <path d="M100,90 C130,60 145,30 145,0 C110,25 100,60 100,90 Z" fill="#3B2A24"/>
+      </svg>
+      <div class="hero-waves">
+        <svg viewBox="0 0 1200 120" preserveAspectRatio="none"><path d="M0,40 C300,90 900,0 1200,50 L1200,120 L0,120 Z" fill="#B7D1E9"/></svg>
+      </div>
+    </div>
+
+    <div class="hero-copy">
+      <h1 class="hero-wordmark">the island edit</h1>
+      <p class="hero-sub">cute finds for island girls — beauty, content-creation gadgets, and things you didn't know you needed. curated from Malta, for Malta.</p>
+    </div>
+  </section>
+
+  <nav class="category-pills" id="category-pills" aria-label="Filter by category">
+    <button class="pill active" data-category="all">All</button>
+  </nav>
+
+  <main>
+    <section id="catalog" class="catalog" aria-label="Product catalog">
+      <p class="loading-note">unpacking the shelf…</p>
+    </section>
+  </main>
+
+  <section class="shipping-note">
+    <p>🌴 Made to order with love — everything ships from our supplier within <strong>2–3 weeks</strong>. Worth the wait, promise.</p>
+  </section>
+
+  <footer class="site-footer">
+    <p>The Island Edit · Malta · Edited by hand via <a href="/admin/" target="_blank" rel="noopener">the studio</a>, paid for securely with Stripe.</p>
+  </footer>
+
+  <!-- Cart drawer -->
+  <aside id="cart-drawer" class="cart-drawer" aria-hidden="true">
+    <div class="cart-drawer-inner">
+      <div class="cart-drawer-head">
+        <h2>Your bag</h2>
+        <button id="cart-close" aria-label="Close bag">×</button>
+      </div>
+      <div id="cart-items" class="cart-items">
+        <p class="cart-empty">Your bag is empty — go treat yourself.</p>
+      </div>
+      <div class="cart-drawer-foot">
+        <label class="note-field-label" for="packaging-note">Packaging note (optional)</label>
+        <input id="packaging-note" class="note-field" type="text" maxlength="140" placeholder="e.g. gift wrap, a specific sticker…" />
+        <div class="cart-total-row">
+          <span>Subtotal</span>
+          <span id="cart-subtotal">€0.00</span>
+        </div>
+        <button id="checkout-btn" class="checkout-btn" disabled>Checkout with Stripe</button>
+        <p id="checkout-error" class="checkout-error" hidden></p>
+      </div>
+    </div>
+  </aside>
+  <div id="cart-scrim" class="cart-scrim" hidden></div>
+
+  <!-- Product detail modal -->
+  <div id="product-modal" class="product-modal" hidden>
+    <div class="product-modal-scrim" id="product-modal-scrim"></div>
+    <div class="product-modal-panel" role="dialog" aria-modal="true" id="product-modal-panel"></div>
+  </div>
+
+  <script src="app.js"></script>
+</body>
+</html>

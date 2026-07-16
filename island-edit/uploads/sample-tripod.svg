@@ -1,0 +1,7 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 600 600">
+  <rect width="600" height="600" fill="#B7D1E9"/>
+  <circle cx="300" cy="230" r="110" fill="none" stroke="#F3D17E" stroke-width="26"/>
+  <rect x="290" y="330" width="20" height="140" fill="#3B2A24"/>
+  <path d="M230,470 L370,470 L340,510 L260,510 Z" fill="#3B2A24"/>
+  <text x="300" y="560" font-family="Georgia, serif" font-size="24" fill="#3B2A24" text-anchor="middle">Replace via /admin</text>
+</svg>

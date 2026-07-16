@@ -1,0 +1,62 @@
+[
+  {
+    "slug": "cloud-soft-brush-set",
+    "name": "Cloud Soft Brush Set",
+    "price": 18.00,
+    "currency": "eur",
+    "description": "A 7-piece brush set in caramel-toned handles, soft enough for everyday base makeup and precise enough for a full glam look. Comes with its own drawstring pouch.",
+    "images": ["/uploads/sample-brushes.svg"],
+    "video": null,
+    "category": "Makeup Brushes & Tools",
+    "editor_note": "editor's pick — so soft",
+    "in_stock": true
+  },
+  {
+    "slug": "little-shell-anklet",
+    "name": "Little Shell Anklet",
+    "price": 9.90,
+    "currency": "eur",
+    "description": "A dainty gold-tone anklet with a tiny shell charm — an everyday layer for beach days and everything after. Adjustable, water-resistant finish.",
+    "images": ["/uploads/sample-jewelry.svg"],
+    "video": null,
+    "category": "Jewelry Finds",
+    "editor_note": null,
+    "in_stock": true
+  },
+  {
+    "slug": "mini-ring-light-tripod",
+    "name": "Mini Ring Light Tripod",
+    "price": 24.90,
+    "currency": "eur",
+    "description": "A pocket-sized tripod with a built-in ring light and phone clip — everything you need to film a GRWM or a get-ready-with-me on the beach. Adjustable height, three light settings, USB rechargeable.",
+    "images": ["/uploads/sample-tripod.svg"],
+    "video": null,
+    "category": "Content Creator Gadgets",
+    "editor_note": null,
+    "in_stock": true
+  },
+  {
+    "slug": "squishy-strawberry-plushie",
+    "name": "Squishy Strawberry Plushie",
+    "price": 16.50,
+    "currency": "eur",
+    "description": "An impossibly soft strawberry plush, palm-sized and perfect for your desk, your bed, or your bag. The kind of thing you buy for yourself \"just because.\"",
+    "images": ["/uploads/sample-plushie.svg"],
+    "video": null,
+    "category": "Jellycats & Plushies",
+    "editor_note": "shelf bestie 🍓",
+    "in_stock": true
+  },
+  {
+    "slug": "sunset-pop-mirror",
+    "name": "Sunset Pop Phone Mirror",
+    "price": 12.50,
+    "currency": "eur",
+    "description": "A pop-out mirror that sticks right to the back of your phone — perfect for a quick touch-up before you post. Comes in a little pastel case that matches your aesthetic, not your little brother's phone case.",
+    "images": ["/uploads/sample-mirror.svg"],
+    "video": null,
+    "category": "Phone Mirrors & Cases",
+    "editor_note": "obsessed with this one 🎀",
+    "in_stock": true
+  }
+]

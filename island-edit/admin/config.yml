@@ -1,0 +1,47 @@
+backend:
+  name: git-gateway
+  branch: main
+
+# After every save, Netlify rebuilds the site (build.js regenerates
+# products.json from these files), so edits go live automatically —
+# usually within a minute or two.
+
+media_folder: "uploads"
+public_folder: "/uploads"
+
+publish_mode: simple
+
+collections:
+  - name: "products"
+    label: "Products"
+    label_singular: "Product"
+    folder: "content/products"
+    create: true
+    delete: true
+    slug: "{{slug}}"
+    summary: "{{name}} — {{price}}"
+    fields:
+      - { label: "Name", name: "name", widget: "string" }
+      - { label: "Price (EUR)", name: "price", widget: "number", value_type: "float", min: 0 }
+      - label: "Category"
+        name: "category"
+        widget: "select"
+        options:
+          - "Phone Mirrors & Cases"
+          - "Content Creator Gadgets"
+          - "Makeup Brushes & Tools"
+          - "Jewelry Finds"
+          - "Jellycats & Plushies"
+      - { label: "In stock", name: "in_stock", widget: "boolean", default: true }
+      - label: "Editor's note"
+        name: "editor_note"
+        widget: "string"
+        required: false
+        hint: "Optional little sticker on the product card, e.g. \"obsessed with this one 🎀\". Leave blank for none."
+      - label: "Photos"
+        name: "images"
+        widget: "list"
+        summary: "{{fields.image}}"
+        field: { label: "Image", name: "image", widget: "image" }
+      - { label: "Video (optional)", name: "video", widget: "file", required: false, hint: "Short product video, mp4 recommended" }
+      - { label: "Description", name: "description", widget: "text" }

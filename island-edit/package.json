@@ -1,0 +1,12 @@
+{
+  "name": "the-island-edit",
+  "version": "1.0.0",
+  "private": true,
+  "description": "The Island Edit — an editable ecommerce storefront for Maltese girls into beauty, content creation, and cute finds. Static site + Decap CMS + Stripe Checkout, deployed on Netlify.",
+  "scripts": {
+    "build": "node build.js"
+  },
+  "dependencies": {
+    "gray-matter": "^4.0.3"
+  }
+}
